@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html data-wf-page="6833efad3334fbf8a866af55" data-wf-site="6833efad3334fbf8a866af59" lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Operation Litecoin: Core v24 | LitVM</title>
+  <meta name="description" content="Help test Litecoin's next major software release and contribute to a stronger, more reliable network. $1,000 in LTC rewards for 10 selected participants.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="css/normalize.min.css" rel="stylesheet" type="text/css">
+  <link href="css/webflow.min.css" rel="stylesheet" type="text/css">
+  <link href="css/litvm.webflow.min.css" rel="stylesheet" type="text/css">
+  <link href="css/litvm-shared.css" rel="stylesheet" type="text/css">
+  <link href="css/operation-litecoin.css" rel="stylesheet" type="text/css">
+  <link rel="preload" as="image" href="/operation-litecoin-assets/art/foundation.webp" imagesrcset="/operation-litecoin-assets/art/foundation-sm.webp 1280w, /operation-litecoin-assets/art/foundation.webp 2560w" imagesizes="100vw">
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+  <link href="images/webclip.png" rel="apple-touch-icon">
+</head>
+<body class="ol">
+<div class="nav-wrap"></div>
+
+<main id="top">
+
+  <!-- ============ hero ============ -->
+  <section class="ol-hero" aria-labelledby="ol-title">
+    <div class="ol-art ol-hero-art" aria-hidden="true">
+      <img class="ol-still" src="/operation-litecoin-assets/art/foundation.webp" srcset="/operation-litecoin-assets/art/foundation-sm.webp 1280w, /operation-litecoin-assets/art/foundation.webp 2560w" sizes="100vw" alt="" fetchpriority="high">
+      <div class="ol-shine"></div>
+    </div>
+    <div class="ol-hero-shade" aria-hidden="true"></div>
+    <div class="ol-wrap ol-hero-inner">
+      <h1 id="ol-title" class="ol-hero-title">
+        <span class="ol-line"><span>Operation</span></span>
+        <span class="ol-line"><span>Litecoin <em>Core v24</em></span></span>
+      </h1>
+      <p class="ol-hero-lede ol-in" style="--d:.55s">Help test Litecoin's next major software release and contribute to a stronger, more reliable network.</p>
+      <div class="ol-hero-cta ol-in" style="--d:.7s">
+        <a class="ol-btn" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v9m0 0L4.5 7M8 10.5 11.5 7M2 14.5h12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Litecoin Core v24</a>
+        <a class="ol-btn ol-btn-ghost" href="#submit">Submit Your Testing Report</a>
+      </div>
+    </div>
+    <div class="ol-wrap ol-hero-foot ol-in" style="--d:.9s">
+      <p class="ol-hero-meta"><strong>$1,000 in LTC</strong><span></span>10 selected participants<span></span>$100 each</p>
+      <a class="ol-scroll-cue" href="#intro" aria-label="Scroll to the campaign details"><span></span></a>
+    </div>
+  </section>
+
+  <div class="ol-field-bg">
+
+  <!-- ============ intro ============ -->
+  <section id="intro" class="ol-sec ol-intro" aria-label="About Operation Litecoin">
+    <div class="ol-wrap ol-intro-grid">
+      <div class="ol-intro-copy">
+        <h2 class="rv">Litecoin continues to evolve, and its community has an important role to play.</h2>
+        <p class="rv">With Litecoin Core v24.0.1-rc1 now available for testing, LitVM is launching <strong class="ol-hl">Operation Litecoin</strong>, a community initiative to help identify bugs, validate new functionality, and support the continued development of the Litecoin network.</p>
+        <p class="rv">As a project building to expand Litecoin's utility, LitVM recognizes the importance of a strong, reliable Litecoin network. Supporting Litecoin Core development benefits the entire ecosystem, and we're proud to dedicate resources to this community initiative.</p>
+      </div>
+      <aside class="ol-reward-card rv" aria-label="Rewards">
+        <p class="ol-label">Community rewards</p>
+        <p class="ol-reward-figure">$1,000<span>in LTC</span></p>
+        <dl class="ol-reward-split">
+          <div><dt>Participants</dt><dd>10</dd></div>
+          <div><dt>Each</dt><dd>$100</dd></div>
+        </dl>
+        <p class="ol-reward-copy">As an incentive, LitVM is committing <strong>$1,000 in LTC rewards, distributed to 10 selected participants ($100 each)</strong> who contribute meaningful testing and feedback.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ about v24 ============ -->
+  <section id="about-v24" class="ol-sec ol-about" aria-labelledby="ol-about-title">
+    <div class="ol-wrap">
+      <header class="ol-head">
+        <h2 id="ol-about-title" class="rv">About Litecoin Core v24</h2>
+        <p class="ol-sub rv">Litecoin Core v24 is a major software update that incorporates the Bitcoin Core 24 codebase, alongside important Litecoin-specific improvements to wallets, MimbleWimble Extension Blocks (MWEB), network operations, and developer functionality.</p>
+      </header>
+      <div class="ol-release rv">
+        <div class="ol-release-top">
+          <div class="ol-release-id">
+            <span class="ol-release-name">Litecoin Core</span>
+            <span class="ol-release-ver">v24.0.1-rc1</span>
+            <span class="ol-badge">Release candidate</span>
+          </div>
+          <a class="ol-text-link" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener">Download Litecoin Core <span class="ol-nw">v24<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+        <div class="ol-release-body">
+          <p class="ol-label">Notable changes include:</p>
+          <ol class="ol-changes">
+            <li><span>01</span>Descriptor wallets enabled by default for newly created wallets.</li>
+            <li><span>02</span>Expanded MWEB wallet and transaction functionality.</li>
+            <li><span>03</span>Improvements to blockchain synchronization and node operation.</li>
+            <li><span>04</span>Updated RPC capabilities and transaction handling.</li>
+            <li><span>05</span>Enhancements to the Litecoin Core desktop interface.</li>
+            <li><span>06</span>Expanded transaction data-carrier relay policies.</li>
+          </ol>
+        </div>
+        <div class="ol-release-foot">
+          <p>Version <strong>v24.0.1-rc1 is a release candidate</strong>, intended for testing ahead of the final release.</p>
+          <p>Community testing can help identify bugs, compatibility problems, and unexpected behavior across different systems and configurations before the software is finalized.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ what to test ============ -->
+  <section id="test" class="ol-sec ol-test" aria-labelledby="ol-test-title">
+    <div class="ol-wrap">
+      <header class="ol-head">
+        <h2 id="ol-test-title" class="rv">What Should You Test?</h2>
+        <p class="ol-sub rv">Whether you're a regular Litecoin user, an experienced node operator, or a developer, there are several ways to contribute.</p>
+        <p class="ol-sub ol-sub-note rv"><strong>You don't need to test everything.</strong> Choose the areas you're familiar with and provide as much useful feedback as possible.</p>
+      </header>
+      <div class="ol-explorer rv">
+        <div class="ol-tabs" role="tablist" aria-label="Testing areas">
+          <button type="button" role="tab" id="tab-install" aria-controls="area-1" aria-selected="true" class="ol-tab"><span class="ol-tab-n">01</span><span class="ol-tab-t">Installation</span></button>
+          <button type="button" role="tab" id="tab-wallet" aria-controls="area-2" aria-selected="false" tabindex="-1" class="ol-tab"><span class="ol-tab-n">02</span><span class="ol-tab-t">Wallets</span></button>
+          <button type="button" role="tab" id="tab-mweb" aria-controls="area-3" aria-selected="false" tabindex="-1" class="ol-tab"><span class="ol-tab-n">03</span><span class="ol-tab-t">MWEB</span></button>
+          <button type="button" role="tab" id="tab-node" aria-controls="area-4" aria-selected="false" tabindex="-1" class="ol-tab"><span class="ol-tab-n">04</span><span class="ol-tab-t">Full node</span></button>
+          <button type="button" role="tab" id="tab-security" aria-controls="area-5" aria-selected="false" tabindex="-1" class="ol-tab"><span class="ol-tab-n">05</span><span class="ol-tab-t">Developer &amp; security</span></button>
+          <span class="ol-tab-ink" aria-hidden="true"></span>
+        </div>
+        <div class="ol-panels">
+          <article id="area-1" class="ol-panel" role="tabpanel" aria-labelledby="tab-install" tabindex="0">
+            <figure class="ol-panel-art" aria-hidden="true"><img src="/operation-litecoin-assets/art/area-install.webp" alt="" loading="lazy"></figure>
+            <div class="ol-panel-grid">
+              <div class="ol-panel-main">
+                <p class="ol-label">Area 01 of 05</p>
+                <h3>Installation, Upgrades &amp; Compatibility</h3>
+                <p>Help establish that Litecoin Core v24 installs and operates reliably across different systems.</p>
+                <p class="ol-note ol-note-warn"><strong>Important:</strong> Upgrading an existing MWEB node database may be irreversible without restoring backups. Read the <a href="#safety">safety information below</a> before upgrading.</p>
+              </div>
+              <div class="ol-panel-side">
+                <p class="ol-label">Suggested tests:</p>
+                <ul class="ol-checks">
+                  <li>Install and launch the release candidate.</li>
+                  <li>Check normal startup, shutdown, and restarting.</li>
+                  <li>Test upgrading from an older Litecoin Core version, following the official backup instructions.</li>
+                  <li>Check for crashes, error messages, or unexpected behavior.</li>
+                  <li>Test compatibility across Windows, macOS, Linux, and different hardware architectures.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article id="area-2" class="ol-panel" role="tabpanel" aria-labelledby="tab-wallet" tabindex="0">
+            <figure class="ol-panel-art" aria-hidden="true"><img src="/operation-litecoin-assets/art/area-wallet.webp" alt="" loading="lazy"></figure>
+            <div class="ol-panel-grid">
+              <div class="ol-panel-main">
+                <p class="ol-label">Area 02 of 05</p>
+                <h3>Wallet Functionality &amp; Migration</h3>
+                <p>Help test wallet operations, existing-wallet compatibility, and the new descriptor-wallet functionality.</p>
+                <p class="ol-note"><strong>Note:</strong> Wallet migration is an experimental feature with specific restrictions, including the lack of support for encrypted legacy-wallet migration. Only attempt it if you understand the process and have prepared verified backups.</p>
+              </div>
+              <div class="ol-panel-side">
+                <p class="ol-label">Suggested tests:</p>
+                <ul class="ol-checks">
+                  <li>Create and use a new Litecoin Core wallet.</li>
+                  <li>Send and receive small amounts of LTC.</li>
+                  <li>Verify balances and transaction histories.</li>
+                  <li>Test wallet backup and restoration using disposable test wallets.</li>
+                  <li>Confirm that existing legacy wallets continue to work after upgrading.</li>
+                  <li>For experienced users, test supported legacy-to-descriptor wallet migration.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article id="area-3" class="ol-panel" role="tabpanel" aria-labelledby="tab-mweb" tabindex="0">
+            <figure class="ol-panel-art" aria-hidden="true"><img src="/operation-litecoin-assets/art/area-mweb.webp" alt="" loading="lazy"></figure>
+            <div class="ol-panel-grid">
+              <div class="ol-panel-main">
+                <p class="ol-label">Area 03 of 05</p>
+                <h3>MWEB Functionality</h3>
+                <p>MWEB is an important area of development in this release, with expanded wallet support and transaction capabilities.</p>
+                <p>Report unexpected behavior, compatibility problems, or other relevant observations.</p>
+              </div>
+              <div class="ol-panel-side">
+                <p class="ol-label">Suggested tests:</p>
+                <ul class="ol-checks">
+                  <li>Send and receive MWEB transactions.</li>
+                  <li>Verify MWEB balances and transaction histories.</li>
+                  <li>Test payments involving transparent and MWEB recipients.</li>
+                  <li>Check wallet behavior after restarting or restoring from backups.</li>
+                  <li>Check compatibility with existing MWEB software and integrations where applicable.</li>
+                  <li>For experienced users, test MWEB descriptors, wallet migration, and PSBT functionality.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article id="area-4" class="ol-panel" role="tabpanel" aria-labelledby="tab-node" tabindex="0">
+            <figure class="ol-panel-art" aria-hidden="true"><img src="/operation-litecoin-assets/art/area-node.webp" alt="" loading="lazy"></figure>
+            <div class="ol-panel-grid">
+              <div class="ol-panel-main">
+                <p class="ol-label">Area 04 of 05</p>
+                <h3>Full-Node Operation &amp; Synchronization</h3>
+                <p>Help test Litecoin Core's network reliability and blockchain synchronization.</p>
+                <p>Full-node testing is particularly suitable for existing Litecoin node operators and technically experienced users.</p>
+              </div>
+              <div class="ol-panel-side">
+                <p class="ol-label">Suggested tests:</p>
+                <ul class="ol-checks">
+                  <li>Perform an Initial Block Download (IBD) using a fresh data directory.</li>
+                  <li>Confirm that blockchain synchronization completes successfully.</li>
+                  <li>Test restarting the node during and after synchronization.</li>
+                  <li>Check peer connectivity and normal operation.</li>
+                  <li>Monitor crashes, synchronization problems, or unusual resource usage.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article id="area-5" class="ol-panel" role="tabpanel" aria-labelledby="tab-security" tabindex="0">
+            <figure class="ol-panel-art ol-art-low" aria-hidden="true"><img src="/operation-litecoin-assets/art/area-security.webp" alt="" loading="lazy"></figure>
+            <div class="ol-panel-grid">
+              <div class="ol-panel-main">
+                <p class="ol-label">Area 05 of 05</p>
+                <h3>Advanced Developer &amp; Security Testing</h3>
+                <p>Developers and security researchers are encouraged to examine more technical aspects of Litecoin Core v24, particularly MWEB security and reliability.</p>
+                <p class="ol-note ol-note-warn"><strong>Security testing must be conducted responsibly.</strong> Do not attempt disruptive attacks or exploit testing against the live Litecoin network. Use isolated or otherwise appropriately controlled testing environments.</p>
+                <p>Potential security vulnerabilities must be reported privately to Litecoin Core developers at <a href="mailto:dev@litecoin.org"><strong>dev@litecoin.org</strong></a>.</p>
+                <p>Never disclose vulnerability details through the LitVM submission form, public GitHub issues, or social media.</p>
+              </div>
+              <div class="ol-panel-side">
+                <p class="ol-label">Areas of interest include:</p>
+                <ul class="ol-checks">
+                  <li>RPC compatibility and regressions, including improved MWEB RPC support.</li>
+                  <li>Descriptor wallet functionality and migration behavior.</li>
+                  <li>Compatibility with existing developer tools and integrations.</li>
+                  <li>Transaction-processing and node-stability issues.</li>
+                  <li>Critical or high-severity vulnerabilities, particularly in MWEB-related code.</li>
+                </ul>
+              </div>
+            </div>
+              <div class="ol-panel-extra">
+                <div>
+                  <p class="ol-label">AI-Assisted Security Research</p>
+                  <p>The Litecoin Core team has also encouraged the use of advanced AI models to review MWEB code for potential vulnerabilities.</p>
+                  <p>Researchers are invited to use frontier AI models and other code-analysis tools to investigate potential security issues, including:</p>
+                </div>
+                <div>
+                  <ul class="ol-checks">
+                    <li>Vulnerabilities that could disrupt or stall the network.</li>
+                    <li>Conditions that could cause nodes to crash.</li>
+                    <li>Flaws that could compromise monetary integrity, including unintended inflation.</li>
+                  </ul>
+                  <p class="ol-fineprint">AI-generated findings must be investigated and supported by technical evidence. A speculative AI response alone is not a verified vulnerability.</p>
+                </div>
+              </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ how to participate ============ -->
+  <section id="participate" class="ol-sec ol-steps-sec" aria-labelledby="ol-steps-title">
+    <div class="ol-wrap">
+      <header class="ol-head">
+        <h2 id="ol-steps-title" class="rv">How to Participate</h2>
+      </header>
+      <ol class="ol-timeline">
+        <li class="ol-step">
+          <span class="ol-node" aria-hidden="true"></span>
+          <p class="ol-label">Step 1</p>
+          <h3>Download Litecoin Core v24</h3>
+          <p>Download Litecoin Core v24.0.1-rc1 from the official Litecoin software distribution directory.</p>
+          <p>Select the appropriate version for your operating system and follow the official installation and download-verification instructions.</p>
+          <a class="ol-text-link" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener">Download Litecoin Core <span class="ol-nw">v24.0.1-rc1<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </li>
+        <li class="ol-step">
+          <span class="ol-node" aria-hidden="true"></span>
+          <p class="ol-label">Step 2</p>
+          <h3>Test the software</h3>
+          <p>Choose one or more areas from the <a href="#test">testing categories above</a>.</p>
+          <p>Document what you tested, the steps you followed, and whether everything worked as expected.</p>
+        </li>
+        <li class="ol-step">
+          <span class="ol-node" aria-hidden="true"></span>
+          <p class="ol-label">Step 3</p>
+          <h3>Report technical bugs or security vulnerabilities</h3>
+          <p>If you discover a software bug, check whether it has already been reported and submit it through the official Litecoin Core GitHub issue tracker.</p>
+          <p><strong>Security vulnerabilities must instead be reported privately to <a href="mailto:dev@litecoin.org">dev@litecoin.org</a>.</strong> Do not post sensitive security findings publicly.</p>
+          <a class="ol-text-link" href="https://github.com/litecoin-project/litecoin/issues" target="_blank" rel="noopener">Litecoin Core GitHub <span class="ol-nw">Issues<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </li>
+        <li class="ol-step">
+          <span class="ol-node" aria-hidden="true"></span>
+          <p class="ol-label">Step 4</p>
+          <h3>Submit your campaign report</h3>
+          <p>Complete the <a href="#submit">LitVM submission form below</a> with details of your testing and any useful observations.</p>
+          <p>If you've reported a technical bug on GitHub, include the issue link.</p>
+          <p>If you've privately reported a potential security vulnerability, you may indicate this and provide the email address used, without disclosing any sensitive technical details.</p>
+        </li>
+      </ol>
+      <p class="ol-steps-note rv">Both useful bug reports and thorough testing reports that identify no problems can qualify for rewards.</p>
+    </div>
+  </section>
+
+  <!-- ============ safety ============ -->
+  <section id="safety" class="ol-sec ol-safety" aria-labelledby="ol-safety-title">
+    <div class="ol-wrap ol-safety-grid">
+      <div class="ol-safety-head">
+        <p class="ol-label ol-label-warn rv"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 1.2 14h13.6L8 1.8Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M8 6.4v3.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="8" cy="11.9" r=".8" fill="currentColor"/></svg>Pre-release software</p>
+        <h2 id="ol-safety-title" class="rv">Important Safety Information</h2>
+        <p class="ol-sub rv"><strong>Litecoin Core v24.0.1-rc1 is pre-release software and may contain bugs.</strong></p>
+        <p class="ol-safety-foot rv">If you're unfamiliar with Litecoin Core or managing wallet backups, avoid upgrading a wallet containing funds solely to participate in this campaign.</p>
+      </div>
+      <div class="ol-safety-list-wrap rv">
+        <p class="ol-label">Please take the following precautions:</p>
+        <ul class="ol-safety-list">
+          <li class="is-key"><strong>Back up your wallets and Litecoin Core data directory before upgrading.</strong></li>
+          <li>This release upgrades existing MWEB node databases using the legacy format. The upgrade is one-way: older Litecoin Core versions cannot use the upgraded database.</li>
+          <li>Returning to an older version may require restoring an earlier data-directory backup or downloading the blockchain again.</li>
+          <li>Restoring blockchain data does not restore lost wallets. Keep wallet backups separately.</li>
+          <li>Consider using a separate data directory and disposable test wallets rather than your primary wallet.</li>
+          <li>Mainnet is enabled by default. Real LTC transactions involve real funds and fees. Use testnet or regtest where appropriate and avoid risking meaningful amounts of LTC.</li>
+          <li>Never share seed phrases, private keys, passwords, or sensitive wallet files.</li>
+          <li>Download the release candidate only from official Litecoin sources.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ reporting ============ -->
+  <section id="reporting" class="ol-sec ol-report" aria-labelledby="ol-report-title">
+    <div class="ol-wrap">
+      <header class="ol-head ol-head-center">
+        <h2 id="ol-report-title" class="rv">Reporting Bugs &amp; Security Vulnerabilities</h2>
+        <p class="ol-sub rv">To ensure findings reach the appropriate developers, please follow the reporting guidelines below.</p>
+      </header>
+      <div class="ol-report-grid">
+        <article class="ol-card rv">
+          <p class="ol-label">Public · GitHub</p>
+          <h3>Technical Software Bugs</h3>
+          <p>Report technical issues through Litecoin Core's official GitHub issue tracker.</p>
+          <p class="ol-label ol-label-sm">Where possible, include:</p>
+          <ul class="ol-checks">
+            <li>Litecoin Core version tested.</li>
+            <li>Operating system and hardware architecture.</li>
+            <li>Steps required to reproduce the issue.</li>
+            <li>Expected and actual behavior.</li>
+            <li>Relevant non-sensitive logs or screenshots.</li>
+          </ul>
+          <p>Check existing issues before submitting a new report to help avoid duplicates.</p>
+          <p>You can include your GitHub issue link in the LitVM campaign submission form.</p>
+          <div class="ol-card-action"><a class="ol-btn ol-btn-ghost ol-btn-sm" href="https://github.com/litecoin-project/litecoin/issues" target="_blank" rel="noopener">Report a Technical Bug</a></div>
+        </article>
+        <article class="ol-card ol-card-private rv">
+          <p class="ol-label">Private · Email</p>
+          <h3>Security Vulnerabilities</h3>
+          <p><strong>Potential security vulnerabilities must be reported privately to Litecoin Core developers.</strong></p>
+          <p>Do not publish sensitive security findings through GitHub issues, social media, or the LitVM campaign form.</p>
+          <p>If you've privately submitted a security report, you can indicate this in your campaign submission and provide the email address used for potential verification.</p>
+          <p>Do not share vulnerability details, exploit instructions, or confidential correspondence with LitVM.</p>
+          <div class="ol-card-action ol-email">
+            <span>Security reporting email:</span>
+            <a href="mailto:dev@litecoin.org">dev@litecoin.org</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  </div>
+
+  <!-- ============ rewards ============ -->
+  <section id="rewards" class="ol-rewards" aria-labelledby="ol-rewards-title">
+    <div class="ol-art ol-rewards-art" aria-hidden="true">
+      <img class="ol-still" src="/operation-litecoin-assets/art/treasury.webp" srcset="/operation-litecoin-assets/art/treasury-sm.webp 1280w, /operation-litecoin-assets/art/treasury.webp 2560w" sizes="100vw" alt="" loading="lazy">
+    </div>
+    <div class="ol-rewards-shade" aria-hidden="true"></div>
+    <div class="ol-wrap ol-rewards-inner">
+      <header class="ol-head ol-rewards-head">
+        <h2 id="ol-rewards-title" class="rv">$1,000 in LTC Community Rewards</h2>
+        <p class="ol-sub rv">To recognize meaningful contributions to Litecoin Core testing, LitVM is allocating <strong>$1,000 in LTC rewards to 10 selected participants</strong>.</p>
+        <p class="ol-sub rv"><strong>Each selected participant will receive $100 worth of LTC.</strong></p>
+      </header>
+      <div class="ol-rewards-grid">
+        <div class="ol-card ol-card-glass rv">
+          <h3>Eligible contributions may include:</h3>
+          <p>Contributions will be assessed based on their usefulness, completeness, relevance, and the quality of information provided.</p>
+          <ul class="ol-checks">
+            <li>Discovering and reporting genuine software bugs.</li>
+            <li>Identifying important compatibility issues.</li>
+            <li>Providing thorough testing reports across supported platforms.</li>
+            <li>Documenting useful results from wallet, MWEB, node, or developer testing.</li>
+            <li>Privately reporting valuable security findings through the appropriate Litecoin Core channel.</li>
+          </ul>
+        </div>
+        <div class="ol-card ol-card-glass rv">
+          <h3>Reward Guidelines</h3>
+          <ul class="ol-rules">
+            <li>Rewards are merit-based, not randomly awarded.</li>
+            <li>Submission does not guarantee selection or payment.</li>
+            <li>Thorough reports that identify no bugs may qualify.</li>
+            <li>Duplicate, misleading, or low-effort submissions may be excluded.</li>
+            <li>Security findings must follow the private reporting procedure and may require confirmation before being considered for rewards.</li>
+            <li>LitVM will review campaign submissions and select 10 reward recipients.</li>
+            <li>Rewards will be paid in LTC, with the LTC amount calculated at the time of distribution.</li>
+            <li>Campaign closing details and reward-selection timing will be communicated through official LitVM channels.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ submit ============ -->
+  <section id="submit" class="ol-sec ol-submit" aria-labelledby="ol-submit-title">
+    <div class="ol-wrap ol-submit-inner">
+      <header class="ol-submit-head">
+        <h2 id="ol-submit-title" class="rv">Submit Your Testing Report</h2>
+        <p class="ol-sub rv">Completed some testing? Share your results below to contribute to the initiative and be considered for an LTC reward.</p>
+        <p class="ol-submit-note rv">Please provide clear, accurate details of the testing you performed. Thoroughness and usefulness matter more than the number of submissions.</p>
+      </header>
+      <div class="ol-form-shell rv">
+        <form id="ol-form" class="ol-form" novalidate>
+          <div class="ol-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="ol-form-intro">
+            <div>
+              <p class="ol-form-intro-title"><strong>Thank you for participating in Operation Litecoin!</strong></p>
+              <p>Complete the form below with details of your Litecoin Core v24 testing. Your submission will be considered for one of 10 community rewards worth $100 in LTC each.</p>
+            </div>
+            <p class="ol-req-note">Fields marked <span class="ol-req">*</span> are required.</p>
+          </div>
+
+          <fieldset class="ol-group">
+            <legend><span class="ol-num">A</span>Participant Information</legend>
+
+            <div class="ol-field">
+              <label for="ol-handle">1. X or Telegram Username <span class="ol-req">*</span></label>
+              <input id="ol-handle" name="handle" type="text" placeholder="@yourusername" autocomplete="off" required maxlength="64">
+            </div>
+
+            <div class="ol-field">
+              <label for="ol-email">2. Email Address <span class="ol-opt">(optional)</span></label>
+              <input id="ol-email" name="email" type="email" autocomplete="email" maxlength="160" aria-describedby="ol-email-help">
+              <p class="ol-help" id="ol-email-help">For contacting you about your submission if necessary.</p>
+            </div>
+
+            <div class="ol-field">
+              <label for="ol-ltc">3. Litecoin (LTC) Reward Address <span class="ol-req">*</span></label>
+              <input id="ol-ltc" name="ltcAddress" type="text" class="ol-mono" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="100" aria-describedby="ol-ltc-help">
+              <div class="ol-help" id="ol-ltc-help">
+                <p>Enter a standard, transparent <strong>Litecoin mainnet receiving address (non-MWEB)</strong> that you control.</p>
+                <p>This address will only be used to send LTC if you are selected for a reward. MWEB, testnet, and other-network addresses are not accepted.</p>
+                <p class="ol-help-warn">Never enter a private key, wallet password, or recovery phrase.</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="ol-group">
+            <legend><span class="ol-num">B</span>Testing Information</legend>
+
+            <fieldset class="ol-field" id="ol-areas-field">
+              <legend>4. Which areas did you test? <span class="ol-req">*</span> <span class="ol-opt">Select all that apply</span></legend>
+              <div class="ol-tiles">
+                <label class="ol-tile"><input type="checkbox" name="areas" value="Installation, upgrades and compatibility"><span>Installation, upgrades and compatibility</span></label>
+                <label class="ol-tile"><input type="checkbox" name="areas" value="Wallet functionality and migration"><span>Wallet functionality and migration</span></label>
+                <label class="ol-tile"><input type="checkbox" name="areas" value="MWEB functionality"><span>MWEB functionality</span></label>
+                <label class="ol-tile"><input type="checkbox" name="areas" value="Full-node operation and synchronization"><span>Full-node operation and synchronization</span></label>
+                <label class="ol-tile"><input type="checkbox" name="areas" value="RPC and advanced developer testing"><span>RPC and advanced developer testing</span></label>
+                <label class="ol-tile"><input type="checkbox" name="areas" value="Security research, including AI-assisted analysis"><span>Security research, including AI-assisted analysis</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="ol-field" id="ol-os-field">
+              <legend>5. Operating System <span class="ol-req">*</span></legend>
+              <div class="ol-seg">
+                <label><input type="radio" name="os" value="Windows"><span>Windows</span></label>
+                <label><input type="radio" name="os" value="macOS"><span>macOS</span></label>
+                <label><input type="radio" name="os" value="Linux"><span>Linux</span></label>
+                <label><input type="radio" name="os" value="Other"><span>Other</span></label>
+              </div>
+            </fieldset>
+
+            <div class="ol-field">
+              <label for="ol-osdetail">6. OS Version and Hardware Architecture <span class="ol-req">*</span></label>
+              <input id="ol-osdetail" name="osDetail" type="text" required maxlength="120" aria-describedby="ol-osdetail-help">
+              <div class="ol-help" id="ol-osdetail-help">
+                <p>Example: Windows 11 / x64, Ubuntu 24.04 / ARM64, macOS / Apple Silicon.</p>
+                <p>If you don't know your hardware architecture, enter "Not sure."</p>
+              </div>
+            </div>
+
+            <div class="ol-field">
+              <label for="ol-version">7. Litecoin Core Version Tested <span class="ol-req">*</span></label>
+              <input id="ol-version" name="version" type="text" class="ol-mono" value="v24.0.1-rc1" required maxlength="40">
+            </div>
+
+            <div class="ol-field">
+              <label for="ol-testing">8. Describe the Testing You Performed <span class="ol-req">*</span></label>
+              <div class="ol-help ol-help-above" id="ol-testing-help">
+                <p>What functionality did you test? What steps did you take?</p>
+                <p>Please be as specific as possible so we can understand the work performed.</p>
+                <p class="ol-help-warn">Do not include confidential security findings.</p>
+              </div>
+              <textarea id="ol-testing" name="testing" rows="6" required maxlength="5000" aria-describedby="ol-testing-help"></textarea>
+            </div>
+
+            <fieldset class="ol-field" id="ol-outcome-field">
+              <legend>9. What Was the Outcome? <span class="ol-req">*</span></legend>
+              <div class="ol-outcomes">
+                <label class="ol-outcome is-ok"><input type="radio" name="outcome" value="Everything worked as expected"><span><i></i>Everything worked as expected</span></label>
+                <label class="ol-outcome is-warn"><input type="radio" name="outcome" value="Some unexpected behavior"><span><i></i>Some unexpected behavior</span></label>
+                <label class="ol-outcome is-bad"><input type="radio" name="outcome" value="I encountered a bug or failure"><span><i></i>I encountered a bug or failure</span></label>
+              </div>
+            </fieldset>
+
+            <div class="ol-field">
+              <label for="ol-results">10. Results and Additional Observations <span class="ol-req">*</span></label>
+              <div class="ol-help ol-help-above" id="ol-results-help">
+                <p>Describe the results of your testing, including anything noteworthy.</p>
+                <p>If everything worked correctly, explain what you successfully tested.</p>
+                <p class="ol-help-warn">Do not include confidential security findings.</p>
+              </div>
+              <textarea id="ol-results" name="results" rows="6" required maxlength="5000" aria-describedby="ol-results-help"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="ol-group">
+            <legend><span class="ol-num">C</span>Bug &amp; Security Reporting</legend>
+
+            <fieldset class="ol-field" id="ol-gh-field">
+              <legend>11. Did you report a technical bug on GitHub? <span class="ol-req">*</span></legend>
+              <div class="ol-seg ol-seg-yn">
+                <label><input type="radio" name="githubReported" value="Yes"><span>Yes</span></label>
+                <label><input type="radio" name="githubReported" value="No"><span>No</span></label>
+              </div>
+              <div class="ol-reveal" data-when="githubReported=Yes" hidden>
+                <label for="ol-ghurl">GitHub Issue URL <span class="ol-req">*</span></label>
+                <input id="ol-ghurl" name="githubUrl" type="url" class="ol-mono" placeholder="https://github.com/litecoin-project/litecoin/issues/…" maxlength="300" aria-describedby="ol-ghurl-help">
+                <p class="ol-help" id="ol-ghurl-help">Please provide the link to your issue in the official Litecoin Core GitHub repository. <a href="https://github.com/litecoin-project/litecoin/issues" target="_blank" rel="noopener">Litecoin Core GitHub Issues</a></p>
+              </div>
+            </fieldset>
+
+            <fieldset class="ol-field" id="ol-sec-field">
+              <legend>12. Have you privately reported a potential security vulnerability to Litecoin Core developers? <span class="ol-req">*</span></legend>
+              <div class="ol-help ol-help-above">
+                <p>Security vulnerabilities must be reported privately to <strong>dev@litecoin.org</strong>.</p>
+                <p class="ol-help-warn"><strong>Do not include any details of the vulnerability in this form.</strong></p>
+              </div>
+              <div class="ol-seg ol-seg-yn">
+                <label><input type="radio" name="securityReported" value="Yes"><span>Yes</span></label>
+                <label><input type="radio" name="securityReported" value="No"><span>No</span></label>
+              </div>
+              <div class="ol-reveal" data-when="securityReported=Yes" hidden>
+                <label for="ol-secemail">Email Address Used for Your Private Security Report <span class="ol-req">*</span></label>
+                <input id="ol-secemail" name="securityEmail" type="email" maxlength="160" aria-describedby="ol-secemail-help">
+                <div class="ol-help" id="ol-secemail-help">
+                  <p>This information is collected solely to help identify and potentially verify your private report. It does not confirm that a vulnerability has been validated.</p>
+                  <p>Do not submit exploit details or confidential communications.</p>
+                </div>
+              </div>
+            </fieldset>
+          </fieldset>
+
+          <fieldset class="ol-group">
+            <legend><span class="ol-num">D</span>Additional Information</legend>
+            <div class="ol-field">
+              <label for="ol-links">13. Supporting Links <span class="ol-opt">(optional)</span></label>
+              <div class="ol-help ol-help-above" id="ol-links-help">
+                <p>Links to non-sensitive screenshots, technical logs, test results, or other supporting evidence.</p>
+                <p class="ol-help-warn">Do not include private keys, recovery phrases, wallet files, credentials, or confidential security findings.</p>
+              </div>
+              <textarea id="ol-links" name="links" rows="3" maxlength="2000" aria-describedby="ol-links-help"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="ol-group ol-group-confirm">
+            <legend><span class="ol-num">E</span>Confirmation</legend>
+            <label class="ol-confirm" id="ol-confirm-field">
+              <input type="checkbox" name="confirm" value="yes" required>
+              <span class="ol-box" aria-hidden="true"></span>
+              <span>I confirm that the information provided accurately reflects testing I performed, that my submission contains no sensitive wallet information or undisclosed security vulnerability details, and that I understand submission does not guarantee a reward. I agree to the use of my submitted information for campaign administration, review, and reward distribution. <span class="ol-req">*</span></span>
+            </label>
+          </fieldset>
+
+          <div class="ol-submit-row">
+            <button type="submit" class="ol-btn ol-btn-submit"><span class="ol-btn-label">Submit Testing Report</span><span class="ol-spin" aria-hidden="true"></span></button>
+            <p class="ol-form-status" role="status" aria-live="polite"></p>
+          </div>
+          <p class="ol-fine">Your submission will be reviewed by the LitVM team. Selected reward recipients will be contacted through the information provided.</p>
+        </form>
+
+        <div class="ol-done" id="ol-done" hidden tabindex="-1">
+          <svg class="ol-done-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 33.5 28 41l16-18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Thank you for contributing to Operation Litecoin!</h3>
+          <p class="ol-lede">Your testing report has been received.</p>
+          <p>Your participation helps support the continued development and reliability of Litecoin Core.</p>
+          <p>Selected reward recipients will be announced or contacted following the campaign review.</p>
+          <p class="ol-fine">Submitting a report does not guarantee a reward.</p>
+        </div>
+      </div>
+    
+    </div>
+  </section>
+
+  <!-- ============ close ============ -->
+  <section class="ol-close" aria-label="Thank you">
+    <div class="ol-wrap">
+      <p class="ol-close-line rv">Thank you for helping strengthen Litecoin.</p>
+      <p class="ol-close-note rv"><em>Operation Litecoin is a community testing initiative organized and funded by LitVM in support of Litecoin Core development.</em></p>
+      <p class="ol-close-links rv">
+        <a href="https://www.litvm.com/">LitVM Website</a>
+        <a href="https://x.com/LitecoinVM" target="_blank" rel="noopener">LitVM on X</a>
+        <a href="https://github.com/litecoin-project/litecoin" target="_blank" rel="noopener">Litecoin Core GitHub</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer></footer>
+</body>
+</html>
