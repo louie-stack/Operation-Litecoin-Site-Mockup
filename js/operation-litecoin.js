@@ -72,6 +72,10 @@
       });
     });
     document.documentElement.classList.add("ol-tabs-on");
+    function edge() { tablist.classList.toggle("is-end", tablist.scrollLeft + tablist.clientWidth >= tablist.scrollWidth - 4); tablist.classList.toggle("is-mid", tablist.scrollLeft > 4); }
+    tablist.addEventListener("scroll", edge, { passive: true });
+    window.addEventListener("resize", edge);
+    setTimeout(edge, 50);
     select(0);
     window.addEventListener("resize", function () {
       placeInk(tabs.filter(function (t) { return t.getAttribute("aria-selected") === "true"; })[0]);

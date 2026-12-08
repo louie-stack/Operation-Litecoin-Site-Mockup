@@ -22,7 +22,7 @@
   <!-- ============ hero ============ -->
   <section class="ol-hero" aria-labelledby="ol-title">
     <div class="ol-art ol-hero-art" aria-hidden="true">
-      <img class="ol-still" src="/operation-litecoin-assets/art/foundation.webp" srcset="/operation-litecoin-assets/art/foundation-sm.webp 1280w, /operation-litecoin-assets/art/foundation.webp 2560w" sizes="100vw" alt="" fetchpriority="high">
+      <img class="ol-still" src="/operation-litecoin-assets/art/foundation.webp" srcset="/operation-litecoin-assets/art/foundation-sm.webp 1280w, /operation-litecoin-assets/art/foundation.webp 2560w" sizes="(max-width: 767px) 250vw, 100vw" alt="" fetchpriority="high">
       <div class="ol-shine"></div>
     </div>
     <div class="ol-hero-shade" aria-hidden="true"></div>
