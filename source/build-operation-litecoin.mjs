@@ -11,7 +11,7 @@ import {load} from 'cheerio';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const URL_ = 'https://www.litvm.com/operation-litecoin';
-const TITLE = 'Operation Litecoin: Core v24 | LitVM';
+const TITLE = 'Operation Litecoin Core v24 | LitVM';
 const DESC = "Help test Litecoin's next major software release and contribute to a stronger, more reliable network. $1,000 in LTC rewards for 10 selected participants.";
 const OG = 'https://www.litvm.com/operation-litecoin-assets/og.jpg';
 
