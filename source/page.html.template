@@ -33,7 +33,7 @@
       </h1>
       <p class="ol-hero-lede ol-in" style="--d:.55s">Help test Litecoin's next major software release and contribute to a stronger, more reliable network.</p>
       <div class="ol-hero-cta ol-in" style="--d:.7s">
-        <a class="ol-btn" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v9m0 0L4.5 7M8 10.5 11.5 7M2 14.5h12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Litecoin Core v24</a>
+        <a class="ol-btn" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener" data-ol-dl aria-haspopup="dialog"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v9m0 0L4.5 7M8 10.5 11.5 7M2 14.5h12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Litecoin Core v24</a>
         <a class="ol-btn ol-btn-ghost" href="#submit">Submit Your Testing Report</a>
       </div>
     </div>
@@ -79,7 +79,7 @@
             <span class="ol-release-ver">v24.0.1-rc1</span>
             <span class="ol-badge">Release candidate</span>
           </div>
-          <a class="ol-text-link" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener">Download Litecoin Core <span class="ol-nw">v24<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <a class="ol-text-link" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener" data-ol-dl aria-haspopup="dialog">Download Litecoin Core <span class="ol-nw">v24<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
         <div class="ol-release-body">
           <p class="ol-label">Notable changes include:</p>
@@ -260,7 +260,7 @@
           <h3>Download Litecoin Core v24</h3>
           <p>Download Litecoin Core v24.0.1-rc1 from the official Litecoin software distribution directory.</p>
           <p>Select the appropriate version for your operating system and follow the official installation and download-verification instructions.</p>
-          <a class="ol-text-link" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener">Download Litecoin Core <span class="ol-nw">v24.0.1-rc1<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <a class="ol-text-link" href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener" data-ol-dl aria-haspopup="dialog">Download Litecoin Core <span class="ol-nw">v24.0.1-rc1<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </li>
         <li class="ol-step">
           <span class="ol-node" aria-hidden="true"></span>
@@ -488,7 +488,7 @@
                 <p>Please be as specific as possible so we can understand the work performed.</p>
                 <p class="ol-help-warn">Do not include confidential security findings.</p>
               </div>
-              <textarea id="ol-testing" name="testing" rows="6" required maxlength="5000" aria-describedby="ol-testing-help"></textarea>
+              <textarea data-lenis-prevent id="ol-testing" name="testing" rows="6" required maxlength="5000" aria-describedby="ol-testing-help"></textarea>
             </div>
 
             <fieldset class="ol-field" id="ol-outcome-field">
@@ -507,7 +507,7 @@
                 <p>If everything worked correctly, explain what you successfully tested.</p>
                 <p class="ol-help-warn">Do not include confidential security findings.</p>
               </div>
-              <textarea id="ol-results" name="results" rows="6" required maxlength="5000" aria-describedby="ol-results-help"></textarea>
+              <textarea data-lenis-prevent id="ol-results" name="results" rows="6" required maxlength="5000" aria-describedby="ol-results-help"></textarea>
             </div>
           </fieldset>
 
@@ -556,7 +556,7 @@
                 <p>Links to non-sensitive screenshots, technical logs, test results, or other supporting evidence.</p>
                 <p class="ol-help-warn">Do not include private keys, recovery phrases, wallet files, credentials, or confidential security findings.</p>
               </div>
-              <textarea id="ol-links" name="links" rows="3" maxlength="2000" aria-describedby="ol-links-help"></textarea>
+              <textarea data-lenis-prevent id="ol-links" name="links" rows="3" maxlength="2000" aria-describedby="ol-links-help"></textarea>
             </div>
           </fieldset>
 
@@ -602,6 +602,50 @@
     </div>
   </section>
 </main>
+
+<dialog class="ol-dl" id="ol-dl" aria-labelledby="ol-dl-title" data-lenis-prevent>
+  <div class="ol-dl-box">
+    <header class="ol-dl-head">
+      <div>
+        <p class="ol-label">Litecoin Core v24.0.1-rc1</p>
+        <h2 id="ol-dl-title">Download for your system</h2>
+      </div>
+      <button class="ol-dl-close" type="button" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+    </header>
+    <div class="ol-dl-grid">
+        <section class="ol-dl-os" data-os="win">
+          <h3>Windows<span class="ol-dl-yours">Your system</span></h3>
+          <ul>
+          <li><a class="ol-dl-file is-primary" href="https://download.litecoin.org/litecoin-24.0.1-rc1/win/litecoin-24.0.1-rc1-win64-setup.exe" download><span class="ol-dl-name">Installer</span><span class="ol-dl-meta">64-bit &middot; .exe</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          <li><a class="ol-dl-file" href="https://download.litecoin.org/litecoin-24.0.1-rc1/win/litecoin-24.0.1-rc1-win64.zip" download><span class="ol-dl-name">Zip archive</span><span class="ol-dl-meta">64-bit &middot; .zip</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          </ul>
+        </section>
+        <section class="ol-dl-os" data-os="mac">
+          <h3>macOS<span class="ol-dl-yours">Your system</span></h3>
+          <ul>
+          <li><a class="ol-dl-file is-primary" href="https://download.litecoin.org/litecoin-24.0.1-rc1/osx/litecoin-24.0.1-rc1-arm64-apple-darwin.dmg" download><span class="ol-dl-name">Apple silicon</span><span class="ol-dl-meta">M1 and later &middot; .dmg</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          <li><a class="ol-dl-file" href="https://download.litecoin.org/litecoin-24.0.1-rc1/osx/litecoin-24.0.1-rc1-x86_64-apple-darwin.dmg" download><span class="ol-dl-name">Intel</span><span class="ol-dl-meta">x86_64 &middot; .dmg</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          </ul>
+        </section>
+        <section class="ol-dl-os" data-os="linux">
+          <h3>Linux<span class="ol-dl-yours">Your system</span></h3>
+          <ul>
+          <li><a class="ol-dl-file is-primary" href="https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-x86_64-linux-gnu.tar.gz" download><span class="ol-dl-name">x86_64</span><span class="ol-dl-meta">64-bit PC &middot; .tar.gz</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          <li><a class="ol-dl-file" href="https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-aarch64-linux-gnu.tar.gz" download><span class="ol-dl-name">ARM64</span><span class="ol-dl-meta">aarch64 &middot; .tar.gz</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          <li><a class="ol-dl-file" href="https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-arm-linux-gnueabihf.tar.gz" download><span class="ol-dl-name">ARM 32-bit</span><span class="ol-dl-meta">armhf &middot; .tar.gz</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          <li><a class="ol-dl-file" href="https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-riscv64-linux-gnu.tar.gz" download><span class="ol-dl-name">RISC-V</span><span class="ol-dl-meta">riscv64 &middot; .tar.gz</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8m0 0L5 7.5M8 10.5l3-3M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          </ul>
+        </section>
+    </div>
+    <div class="ol-dl-foot">
+      <p>Verify your download against the signed checksums before installing.</p>
+      <div class="ol-dl-links">
+        <a href="https://download.litecoin.org/litecoin-24.0.1-rc1/SHA256SUMS.asc" target="_blank" rel="noopener">SHA256SUMS.asc</a>
+        <a href="https://download.litecoin.org/litecoin-24.0.1-rc1/" target="_blank" rel="noopener">All files and source</a>
+      </div>
+    </div>
+  </div>
+</dialog>
 
 <footer></footer>
 </body>

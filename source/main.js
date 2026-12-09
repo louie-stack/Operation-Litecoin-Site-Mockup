@@ -7,11 +7,12 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
 const lenis = RM ? null : new Lenis({ lerp: 0.1, smoothWheel: true });
+window.olLenis = lenis; // the download dialog stops/starts it
 window.olScrollTo = (target, offset = -90) => {
   if (lenis) lenis.scrollTo(target, { offset, duration: 1.4 });
   else (typeof target === 'number' ? window.scrollTo(0, target) : target.scrollIntoView());
 };
-$$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
+$$('a[href^="#"]:not([data-ol-dl])').forEach((a) => a.addEventListener('click', (e) => {
   const t = $(a.getAttribute('href'));
   if (!t) return;
   e.preventDefault();

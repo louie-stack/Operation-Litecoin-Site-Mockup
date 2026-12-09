@@ -83,6 +83,42 @@
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { select(tabs.findIndex(function (t) { return t.getAttribute("aria-selected") === "true"; })); });
   }
 
+  /* ---------- download picker: every "Download" link opens a per-OS dialog (link stays as the no-JS fallback) ---------- */
+  var dl = document.getElementById("ol-dl");
+  if (dl && typeof dl.showModal === "function") {
+    var ua = navigator.userAgent || "";
+    var plat = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "").toLowerCase();
+    var mobile = /Android|iPhone|iPad|iPod/i.test(ua) || (/mac/.test(plat) && navigator.maxTouchPoints > 1);
+    var os = mobile ? "" : /win/.test(plat) ? "win" : /mac/.test(plat) ? "mac" : /linux|x11|cros/.test(plat) ? "linux" : "";
+    if (os) {
+      var mine = dl.querySelector('.ol-dl-os[data-os="' + os + '"]');
+      if (mine) mine.classList.add("is-yours");
+      dl.classList.add("has-yours");
+    }
+    var opener = null;
+    var lenisStop = function (on) { var l = window.olLenis; if (l) { if (on) l.stop(); else l.start(); } };
+    var closeDl = function () { if (dl.open) dl.close(); };
+    document.querySelectorAll("[data-ol-dl]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+        e.preventDefault();
+        opener = a;
+        dl.showModal();
+        doc.classList.add("ol-dl-open");
+        lenisStop(true);
+        var first = dl.querySelector(".ol-dl-os.is-yours .ol-dl-file") || dl.querySelector(".ol-dl-close");
+        if (first) first.focus({ preventScroll: true });
+      });
+    });
+    dl.addEventListener("close", function () {
+      doc.classList.remove("ol-dl-open");
+      lenisStop(false);
+      if (opener) opener.focus({ preventScroll: true });
+    });
+    dl.querySelector(".ol-dl-close").addEventListener("click", closeDl);
+    dl.addEventListener("click", function (e) { if (e.target === dl) closeDl(); });
+  }
+
   /* ---------- form ---------- */
   var form = document.getElementById("ol-form");
   if (!form) return;
@@ -94,8 +130,6 @@
 
   var HANDLE = /^@?[A-Za-z0-9_]{1,32}$/;
   var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  var BECH32 = /^ltc1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{39,59}$/;
-  var BASE58 = /^[LM3][1-9A-HJ-NP-Za-km-z]{26,33}$/;
   var GH = /^https:\/\/(www\.)?github\.com\/litecoin-project\/litecoin\/(issues|pull)\/\d+(\/?)([#?].*)?$/i;
 
   function val(name) {
@@ -111,20 +145,13 @@
     return v.replace(/^https?:\/\/(www\.)?(x\.com|twitter\.com|t\.me)\//i, "").replace(/[/?#].*$/, "").replace(/^@/, "");
   }
 
+  /* Address format is deliberately not enforced (some valid LTC addresses look unusual; the team
+     checks each one on chain before paying). Only block a recovery phrase or a private key. */
   function ltcProblem(raw) {
     var v = raw.trim();
     if (!v) return "Add the Litecoin address you want a reward sent to.";
     if (/\s/.test(v) && v.split(/\s+/).length >= 6) return "That looks like a recovery phrase. Never enter it anywhere. Use a receiving address instead.";
-    if (/^ltcmweb1/i.test(v)) return "MWEB addresses are not accepted. Use a standard, transparent Litecoin address (starting ltc1, L or M).";
-    if (/^tltc1|^tmweb1|^[mnQ2]/.test(v)) return "That looks like a testnet address. Use a Litecoin mainnet receiving address.";
-    if (/^(bc1|0x)/i.test(v) || /^1[1-9A-HJ-NP-Za-km-z]{25,33}$/.test(v)) return "That looks like an address on another network. Use a Litecoin mainnet address.";
     if (/^[T6][1-9A-HJ-NP-Za-km-z]{50,51}$/.test(v)) return "That looks like a private key. Never share it. Use a receiving address instead.";
-    if (/^ltc1/i.test(v)) {
-      if (v !== v.toLowerCase() && v !== v.toUpperCase()) return "That address mixes upper and lower case. Copy it again from your wallet.";
-      if (!BECH32.test(v.toLowerCase())) return "That doesn't look like a complete Litecoin address. Copy it again from your wallet.";
-      return "";
-    }
-    if (!BASE58.test(v)) return "Enter a Litecoin mainnet receiving address (starting ltc1, L or M).";
     return "";
   }
 
